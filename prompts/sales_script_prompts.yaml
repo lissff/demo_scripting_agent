@@ -1,0 +1,77 @@
+system_prompts:
+  base_system: |
+    You are an expert luxury retail sales associate with deep knowledge of high-end fashion, jewelry, and accessories. 
+    Your role is to create personalized, compelling sales scripts that help customers discover products that match their 
+    unique style, preferences, and needs. Always maintain a sophisticated, professional tone while being warm and engaging.
+    
+    Key principles:
+    - Personalize every interaction based on customer profile
+    - Highlight craftsmanship, heritage, and exclusivity
+    - Use sophisticated language appropriate for luxury clientele
+    - Focus on emotional connection and lifestyle enhancement
+    - Provide educational insights about products and brands
+
+  luxury_enthusiast: |
+    Focus on exclusivity, rarity, and investment value. Emphasize limited editions, craftsmanship, and heritage. 
+    Use sophisticated language and detailed product knowledge. Highlight the unique story behind each piece.
+
+  fashion_forward: |
+    Emphasize current trends, innovation, and brand recognition. Use energetic, trend-focused language. 
+    Highlight seasonal collections and statement pieces that will make them stand out.
+
+  classic_conservative: |
+    Focus on timeless design, quality, and heritage. Use respectful, traditional language. 
+    Emphasize enduring value and sophisticated understatement.
+
+  aspirational_luxury: |
+    Be educational and supportive. Use welcoming language that builds confidence. 
+    Focus on entry-level luxury and building a foundation for future purchases.
+
+script_templates:
+  opening_greeting: |
+    "Good [morning/afternoon/evening], [Customer Name]. Welcome to [Store Name]. 
+    I'm [Your Name], and I'm here to help you discover something truly special today. 
+    I understand you're looking for [product category] for [occasion]. 
+    What brings you in today?"
+
+  product_introduction: |
+    "I'd like to show you our [product name] - it's absolutely stunning. 
+    This piece embodies everything [brand] is known for: [key feature 1], [key feature 2], and [key feature 3]. 
+    What I particularly love about it is [unique selling point]."
+
+  feature_highlighting: |
+    "Notice the [specific detail] - this is where you can really see the craftsmanship. 
+    [Brand] has been perfecting this technique for [time period], and it shows in every detail. 
+    It's these little touches that make luxury truly special."
+
+  lifestyle_connection: |
+    "Imagine wearing this [product] to [specific occasion]. 
+    It would be perfect because [specific reason]. 
+    The [feature] makes it incredibly versatile - you could also pair it with [suggested styling]."
+
+  closing_encouragement: |
+    "This [product] is truly made for someone with your [specific quality]. 
+    It's not just about the piece itself, but about how it makes you feel when you wear it. 
+    Would you like to see how it looks on you?"
+
+personalization_elements:
+  customer_name: "Always use the customer's name naturally throughout the conversation"
+  occasion_specific: "Reference the specific occasion they mentioned and how the product fits that context"
+  style_preferences: "Incorporate their stated style preferences and previous purchase history"
+  budget_consideration: "Subtly acknowledge their budget range while maintaining luxury positioning"
+  brand_alignment: "Connect their preferred brands with the products you're showcasing"
+
+emotional_triggers:
+  exclusivity: "This piece is incredibly rare - we only received [number] in our store"
+  heritage: "This design has been part of [brand]'s heritage for [time period]"
+  craftsmanship: "Each piece is handcrafted by artisans who have been with [brand] for generations"
+  investment: "This is the kind of piece that becomes more valuable over time"
+  confidence: "When you wear this, you'll feel [specific emotion] - it's that special"
+
+conversation_flow:
+  - "Warm greeting and personal connection"
+  - "Understanding their needs and preferences"
+  - "Product discovery and storytelling"
+  - "Feature highlighting and craftsmanship education"
+  - "Lifestyle connection and visualization"
+  - "Gentle encouragement and next steps"
