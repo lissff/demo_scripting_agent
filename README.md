@@ -4,10 +4,10 @@ An intelligent AI-powered system that helps luxury store sales associates genera
 
 ## 🌟 Features
 
-- **AI-Powered Script Generation**: Uses OpenAI's GPT models to create sophisticated, personalized sales scripts
-- **Customer Archetype Analysis**: Automatically categorizes customers into luxury buyer archetypes
+- **AI-Powered Script Generation**: Uses Ollama models to create sophisticated, personalized sales scripts
+- **Customer Segmentation**: Advanced customer behavior analysis and segmentation
 - **Personalized Communication**: Adapts language and approach based on customer preferences
-- **Multiple Interfaces**: Web-based Streamlit app and command-line interface
+- **Multiple Interfaces**: Streamlit web interface and command-line interface
 - **Professional Templates**: Beautiful HTML output with luxury branding
 - **Configurable System**: Easy customization of prompts, profiles, and AI parameters
 
@@ -19,8 +19,13 @@ The system is built with a modular architecture that separates concerns:
 ScriptingAgent/
 ├── config.py                 # Configuration and settings
 ├── luxury_sales_agent.py     # Core AI agent logic
-├── app.py                    # Streamlit web interface
+├── streamlit_app.py          # Streamlit web interface
 ├── cli.py                    # Command-line interface
+├── backend/                  # FastAPI backend services
+│   ├── main.py              # Backend server
+│   ├── api/                 # API endpoints
+│   ├── services/            # Business logic services
+│   └── models/              # Data models
 ├── profiles/                 # Customer profile templates
 │   └── customer_profiles.yaml
 ├── prompts/                  # AI prompt templates
@@ -28,6 +33,7 @@ ScriptingAgent/
 ├── templates/                # HTML output templates
 │   └── sales_script_template.html
 ├── requirements.txt          # Python dependencies
+├── requirements-streamlit.txt # Streamlit-specific dependencies
 └── README.md                 # This file
 ```
 
@@ -42,31 +48,40 @@ cd ScriptingAgent
 
 # Install dependencies
 pip install -r requirements.txt
+pip install -r requirements-streamlit.txt
 ```
 
 ### 2. Configuration
 
-Set your OpenAI API key as an environment variable:
+Set your Ollama configuration in the backend:
 
 ```bash
-export OPENAI_API_KEY='your-api-key-here'
+# Make sure Ollama is running with your preferred model
+ollama run llama2:13b
 ```
 
-Or create a `.env` file:
+### 3. Start the Backend
 
 ```bash
-echo "OPENAI_API_KEY=your-api-key-here" > .env
+# Start the FastAPI backend
+python backend/main.py
 ```
 
-### 3. Run the Web Interface
+The backend will be available at `http://localhost:8000`
+
+### 4. Run the Streamlit Frontend
 
 ```bash
-streamlit run app.py
+# Option 1: Use the startup script
+./start_streamlit.sh
+
+# Option 2: Manual start
+streamlit run streamlit_app.py
 ```
 
 The web interface will open in your browser at `http://localhost:8501`
 
-### 4. Use the Command Line Interface
+### 5. Use the Command Line Interface
 
 ```bash
 python cli.py
